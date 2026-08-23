@@ -1,0 +1,4 @@
+openai>=1.68.0
+yfinance>=0.2.40
+tenacity>=8.2.0
+python-dotenv>=1.0.0
